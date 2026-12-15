@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Panadería Harupan</title>
+  <link rel="stylesheet" href="panaderia.css">
+</head>
+<body>
+
+  <div class="pagina">
+
+    <header>
+      <p class="logo">🥐 Harupan</p>
+      <nav>
+        <a href="#menu">Menú</a>
+        <a href="#">Ubicación</a>
+        <a href="#" onclick="verContacto(); return false;">Contacto</a>
+        <a href="#" onclick="verCalificar(); return false;">Calificar</a>
+        
+      </nav>
+      <button class="boton-carrito" onclick="verCarrito()">🛒 Carrito (<span id="contador">0</span>)</button>
+    </header>
+
+    <section class="portada">
+      <h1>Panadería Harupan</h1>
+      <p>Pan recién horneado, todos los días</p>
+      <p class="sub">Postres bonitos, suaves y deliciosos, hechos con amor</p>
+      <a href="#menu" class="boton-cafe">VER PANES</a>
+    </section>
+
+    <section id="menu" class="menu">
+      <h2>Nuestros Panes</h2>
+      <div class="productos">
+
+        <div class="producto">
+          <img src="concha-rosa.jpeg" alt="Concha rosa">
+          <h3>Concha Rosa</h3>
+          <p>Fresa / Vainilla</p>
+          <strong>$18.00</strong>
+          <button onclick="agregar('Concha Rosa', 18)">Añadir +</button>
+        </div>
+
+        <div class="producto">
+          <img src="rol.jpeg" alt="Rol de canela">
+          <h3>Rol de Canela</h3>
+          <p>Con glaseado</p>
+          <strong>$25.00</strong>
+          <button onclick="agregar('Rol de Canela', 25)">Añadir +</button>
+        </div>
+
+        <div class="producto">
+          <img src="dona.jpeg" alt="Dona">
+          <h3>Dona Crumble</h3>
+          <p>Cajeta / Galleta</p>
+          <strong>$16.00</strong>
+          <button onclick="agregar('Dona Crumble', 22)">Añadir +</button>
+        </div>
+
+        <div class="producto">
+          <img src="eclair.jpeg" alt="Eclair">
+          <h3>Eclair de Chocolate</h3>
+          <p>Relleno cremoso</p>
+          <strong>$26.00</strong>
+          <button onclick="agregar('Eclair de Chocolate', 28)">Añadir +</button>
+        </div>
+
+        <div class="producto">
+          <img src="profiterol.jpeg" alt="Profiterol">
+          <h3>Profiterol de Fresa</h3>
+          <p>Crema de fresa</p>
+          <strong>$30.00</strong>
+          <button onclick="agregar('Profiterol de Fresa', 30)">Añadir +</button>
+        </div>
+
+        <div class="producto">
+          <img src="cheesecake.jpeg" alt="Cheesecake">
+          <h3>Rebanada Cheesecake</h3>
+          <p>Chocolate / Oreo</p>
+          <strong>$35.00</strong>
+          <button onclick="agregar('Rebanada Cheesecake', 35)">Añadir +</button>
+        </div>
+
+        <div class="producto">
+          <img src="tartaleta.jpeg" alt="Tartaleta">
+          <h3>Tartaleta de Frutas</h3>
+          <p>Fresa, mora y blueberry</p>
+          <strong>$32.00</strong>
+          <button onclick="agregar('Tartaleta de Frutas', 32)">Añadir +</button>
+        </div>
+
+        <div class="producto">
+          <img src="rollo-kitty.jpeg" alt="Rollo Kitty">
+          <h3>Rollo Kitty</h3>
+          <p>Vainilla y crema</p>
+          <strong>$35.00</strong>
+          <button onclick="agregar('Rollo Kitty', 38)">Añadir +</button>
+        </div>
+
+        <div class="producto">
+          <img src="pastel-gatito.jpeg" alt="Pastel gatito">
+          <h3>Pastel Gatito</h3>
+          <p>Fresa y plátano</p>
+          <strong>$45.00</strong>
+          <button onclick="agregar('Pastel Gatito', 45)">Añadir +</button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="promo">
+      <img src="concha-rosa.jpeg" alt="Concha">
+      <div class="promo-texto">
+        <h2>¡Miercoles 2x1!</h2>
+        <p>En la compra de 2<br>Conchas Rosas</p>
+        <strong class="precio">$18.00</strong>
+        <button class="boton-cafe" onclick="agregar('Conchas 2x1', 18)">Pedir a domicilio</button>
+      </div>
+    </section>
+
+  </div>
+
+  <div id="contacto" class="carrito-oculto">
+  <div class="ventana">
+    <h2>Contáctanos 🥐</h2>
+    <p>Síguenos en nuestras redes de HaruPan</p>
+
+    <div class="redes">
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="instagram.jpeg" alt="Instagram">
+        <br>Instagram<br><small>@harupan</small>
+      </a>
+      <a href="https://www.tiktok.com" target="_blank">
+        <img src="tiktok.jpeg" alt="TikTok">
+        <br>TikTok<br><small>@harupan</small>
+      </a>
+      <a href="https://www.facebook.com" target="_blank">
+        <img src="facebook.jpeg" alt="Facebook">
+        <br>Facebook<br><small>HaruPan</small>
+      </a>
+      <a href="" target="_blank">
+        <img src="whatsapp.jpeg" alt="WhatsApp">
+        <br>WhatsApp<br><small>Pedidos</small>
+      </a>
+    </div>
+
+    <button onclick="cerrarContacto()">Cerrar</button>
+  </div>
+</div>
+
+<div id="calificar" class="carrito-oculto">
+  <div class="ventana">
+    <h2>Califica HaruPan 🥐</h2>
+    <p>¿Cómo te fue con tu pedido?</p>
+
+    <div class="estrellas">
+      <span onclick="ponerEstrellas(1)">⭐</span>
+      <span onclick="ponerEstrellas(2)">⭐</span>
+      <span onclick="ponerEstrellas(3)">⭐</span>
+      <span onclick="ponerEstrellas(4)">⭐</span>
+      <span onclick="ponerEstrellas(5)">⭐</span>
+    </div>
+    <p id="texto-estrellas">Toca una estrellita</p>
+
+    <textarea id="comentario" placeholder="Escribe tu comentario... ¿Te gustó el pan?"></textarea>
+
+    <br>
+    <button onclick="enviarCalificacion()">Enviar calificación</button>
+    <button onclick="cerrarCalificar()">Cerrar</button>
+  </div>
+</div>
+
+  <script>
+    let carrito = [];
+    let total = 0;
+
+    function agregar(nombre, precio) {
+      carrito.push({ nombre: nombre, precio: precio });
+      total = total + precio;
+      actualizarCarrito();
+      alert(nombre + " agregado al carrito");
+    }
+
+    function actualizarCarrito() {
+      document.getElementById("contador").textContent = carrito.length;
+      document.getElementById("total").textContent = total;
+      let lista = document.getElementById("lista");
+      lista.innerHTML = "";
+      if (carrito.length === 0) {
+        lista.innerHTML = "<p>Tu carrito está vacío</p>";
+        return;
+      }
+      carrito.forEach(function(producto, i) {
+        lista.innerHTML += `
+          <div class="item-carrito">
+            <span>${producto.nombre} - $${producto.precio}.00</span>
+            <button onclick="quitar(${i})">X</button>
+          </div>
+        `;
+      });
+    }
+
+    function quitar(i) {
+      total = total - carrito[i].precio;
+      carrito.splice(i, 1);
+      actualizarCarrito();
+    }
+
+    function vaciar() {
+      carrito = [];
+      total = 0;
+      actualizarCarrito();
+    }
+
+    function verCarrito() {
+      document.getElementById("carrito").style.display = "block";
+    }
+
+    function cerrarCarrito() {
+      document.getElementById("carrito").style.display = "none";
+    }
+
+    function pedir() {
+      if (carrito.length === 0) {
+        alert("Primero agrega algo al carrito");
+        return;
+      }
+      alert("¡Pedido hecho! Total: $" + total + ".00. Te lo llevamos a domicilio 🛵");
+      vaciar();
+      cerrarCarrito();
+    }
+
+    
+
+    function verContacto() {
+    document.getElementById("contacto").style.display = "block";
+    }
+
+    function cerrarContacto() {
+    document.getElementById("contacto").style.display = "none";
+    }
+
+    let calificacion = 0;
+
+function verCalificar() {
+  document.getElementById("calificar").style.display = "block";
+}
+
+function cerrarCalificar() {
+  document.getElementById("calificar").style.display = "none";
+}
+
+function ponerEstrellas(n) {
+  calificacion = n;
+  let mensajes = ["", "No me gustó 😢", "Más o menos 🙂", "Estuvo bien 😊", "Me encantó 😍", "¡Perfecto! ¡Lo amo! 🥐💖"];
+  document.getElementById("texto-estrellas").innerText = mensajes[n] + " - " + n + " de 5 estrellas";
+}
+
+function enviarCalificacion() {
+  if (calificacion == 0) {
+    alert("Primero elige cuántas estrellitas nos das");
+    return;
+  }
+  alert("¡Gracias por calificarnos con " + calificacion + " estrellas! 🥐💖");
+  cerrarCalificar();
+
+  
+}
+
+    actualizarCarrito();
+</script>
+
+</body>
+</html>

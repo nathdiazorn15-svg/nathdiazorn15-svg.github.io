@@ -1,0 +1,81 @@
+*{
+    margin:0;padding:0;box-sizing:border-box;
+}
+body{
+    font-family:'M PLUS Rounded 1c',sans-serif;
+    color:#6b4a3a;
+}
+.pagina-login{
+    background:url('fondo.jpg') center/cover no-repeat;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px 14px;
+}
+.login-box{
+    background:rgba(255,255,255,.92);
+    border-radius:28px;width:min(480px,96vw);
+    padding:22px 24px 26px;text-align:center;
+    border:3px solid #e8c9b0;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+.login-box h1{
+    font-family:'Cookie',cursive;
+    font-size:3.9rem;line-height:.9;
+}
+.subtitulo{
+    font-size:.85rem;
+    color:#ff8fa3;
+    font-weight:800;
+    margin:4px 0 6px;
+}
+.usagi-img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid #ffd1d8;
+    margin:6px auto 4px;
+    display:block;
+    background:#ffe6eb;
+}
+.historia{
+    background:#fff7e8;
+    border:1.5px dashed #e0bba8;
+    border-radius:16px;
+    padding:14px;
+    text-align:left;
+    font-size:.82rem;
+    line-height:1.55;
+    margin:12px 0;
+}
+.historia h3{
+    font-family:'Cookie',cursive;
+    font-size:1.7rem;
+    text-align:center;
+    margin-bottom:4px;
+}
+.historia p{
+    margin-top:8px
+}
+.btn-ingresar{
+    display:block;
+    background:#ff8fa3;
+    color:#fff;
+    padding:15px 24px;
+    border-radius:50px;
+    font-weight:800;
+    font-size:1.05rem;
+    text-decoration:none;
+    margin-top:14px;
+    box-shadow:0 6px 14px rgba(255,100,130,.35);
+}
+.btn-ingresar:hover{
+    opacity:.9;
+}
+.nota{
+    font-size:.68rem;
+    opacity:.5;
+    margin-top:10px;
+}
